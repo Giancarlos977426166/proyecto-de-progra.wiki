@@ -1,3 +1,3 @@
-hacer una servidor web de registro de asistencias, donde los alumnos pueden marcar sus asistencias, y los docentes tienen ciertos privilegios como modificar la asistencia en caso el alumno no se encuentra en clase.
-Con su respectivo login/registro de Usuario y opciones de recuperación de contraseñas.
+Hacer una servidor web de registro de asistencias, donde los alumnos pueden marcar sus asistencias en los diferentes cursos que lleven en el presente semestre, y los docentes tengan ciertos privilegios como modificar la asistencia de los estudiantes, en los cursos que el docente se encuentre acotrinando.
+Con su respectivo login/registro de Usuario y opciones de recuperación de contraseñas, habrá 2 usuarios que será el estudiante y docente respectivamente.
 su manejo de sesiones 
