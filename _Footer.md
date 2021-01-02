@@ -1,0 +1,1 @@
+hacer un registro de asistencias, donde los alumnos pueden marcar sus asistencias, y los docentes tienen ciertos privilegios como modificar la asistencia en caso el alumno no se encuentra en clase
