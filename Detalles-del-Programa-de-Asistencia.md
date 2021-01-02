@@ -1,2 +1,5 @@
-Welcome to the proyecto-de-progra wiki!
-asd
+
+Integrantes:
+-Nicolas Vila Quispe
+-Ronald Alcarraz Romero
+-Giancarlos Quintana Balandra
