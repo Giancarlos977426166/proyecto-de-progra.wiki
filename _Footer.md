@@ -1,3 +1,5 @@
-Hacer una servidor web de registro de asistencias, donde los alumnos pueden marcar sus asistencias en los diferentes cursos que lleven en el semestre, el alumno podrá marcar como presente, no asistió, tardanza y los docentes tengan ciertos privilegios como modificar la asistencia de los estudiantes, en los cursos que el docente se encuentre adoctrinando, el docente solo podrá poner al alumno como si asistió o caso contrario no asistió.
-Con su respectivo login /registro de Usuario y opciones de recuperación de contraseñas, habrá 2 usuarios que será el estudiante y docente respectivamente.
-Su manejo de sesiones 
+Hacer una servidor web de registro de asistencias, donde los alumnos pueden ver sus asistencias en los diferentes cursos que lleven en el semestre,  los docentes llenaran la asistencia de los diferente cursos que lleven, en los cursos que el docente se encuentre adoctrinando, el docente solo podrá poner al alumno como presente.
+Con su respectivo login /registro de Usuario y opciones de recuperación de contraseñas, habrá 2 usuarios que será el estudiante y docente respectivamente y un tercero llamado como administrador el cual no podrá ser registrado puesto que ya viene preestablecido en nuestra base de datos.
+El administrador tendrá cierto privilegios como la inserción de un nuevo curso, o la designación de un docente a un curso.
+el usuario será predeterminado: "admin@gmail.com"
+y su contraseña: "123456"
